@@ -1,5 +1,5 @@
 ---
-title: "GitHub Copilot Fusion について"
+title: "AI モデル自動ルーティング機能 GitHub Copilot Fusion 登場！複数モデルの「いいとこ取り」で、低コストと高性能を両立へ"
 emoji: "🤖"
 type: "tech" # tech: 技術記事 / idea: アイデア
 topics: [CSharp, Azure, AzureFunctions, AI, Copilot]
