@@ -86,9 +86,15 @@ Claude Code ＋ Opus 5.5 Max との差は 2 点以内で、
 
 ↑ 私も聞いてて全く同じ表情したわ（右）
 
-参考）GitHub Copilot benchmarks
+### 参考）GitHub Copilot benchmarks
+
+ベンチマークが公開されています
 
 https://benchmarks.github.com/
+
+![](https://static.zenn.studio/user-upload/0791047700f1-20261105.png)
+
+![](https://static.zenn.studio/user-upload/d3f7659be94e-20261105.png)
 
 ## 使い始め方と注意点
 
