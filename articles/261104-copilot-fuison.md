@@ -86,6 +86,10 @@ Claude Code ＋ Opus 5.5 Max との差は 2 点以内で、
 
 ↑ 私も聞いてて全く同じ表情したわ（右）
 
+参考）GitHub Copilot benchmarks
+
+https://benchmarks.github.com/
+
 ## 使い始め方と注意点
 
 VS Code、Copilot CLI、GitHub Copilot app、JetBrains IDEsで、クライアントを更新し、モデル選択から Copilot Fusion → 処理レベルを選びます。
